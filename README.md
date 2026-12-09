@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/alice-logo.webp" alt="ALICE Logo" width="220" />
+</p>
+ 
  <p align="center">
   <img src="https://img.shields.io/badge/PROJECT-ALICE-8A2BE2?style=for-the-badge" alt="ALICE Project" />
   <img src="https://img.shields.io/badge/STATUS-ACTIVE%20DEVELOPMENT-orange?style=for-the-badge" alt="Active Development" />
