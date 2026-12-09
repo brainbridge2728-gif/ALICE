@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/alice-logo.webp" alt="ALICE Logo" width="220" />
+  <img src="assets/alice-logo.webp.webp" alt="ALICE Logo" width="220" />
 </p>
  
  <p align="center">
