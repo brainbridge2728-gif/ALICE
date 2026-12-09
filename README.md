@@ -1,262 +1,434 @@
+ <p align="center">
+  <img src="https://img.shields.io/badge/PROJECT-ALICE-8A2BE2?style=for-the-badge" alt="ALICE Project" />
+  <img src="https://img.shields.io/badge/STATUS-ACTIVE%20DEVELOPMENT-orange?style=for-the-badge" alt="Active Development" />
+  <img src="https://img.shields.io/badge/ORGANIZATION-VYRON-black?style=for-the-badge" alt="VYRON" />
+</p>
+
+<h1 align="center">ALICE</h1>
+
+<h3 align="center">Artificial Labile Intelligent Cybernated Existence</h3>
+
 <p align="center">
-  <a href="https://librechat.ai">
-    <img src="client/public/assets/logo.svg" height="256">
-  </a>
-  <h1 align="center">
-    <a href="https://librechat.ai">LibreChat</a>
-  </h1>
+  <strong>A unified AI platform for intelligent interaction, development, and task execution.</strong>
 </p>
 
 <p align="center">
-  <strong>English</strong> ·
-  <a href="README.zh.md">中文</a> ·
-  <a href="README.ru.md">Русский</a>
+  <img src="https://img.shields.io/badge/React-Frontend-61DAFB?style=flat&logo=react&logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/Node.js-Backend-339933?style=flat&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/MongoDB-Database-47A248?style=flat&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Docker-Infrastructure-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Git-Version%20Control-F05032?style=flat&logo=git&logoColor=white" alt="Git" />
 </p>
 
 <p align="center">
-  <a href="https://discord.librechat.ai"> 
-    <img
-      src="https://img.shields.io/discord/1086345563026489514?label=&logo=discord&style=for-the-badge&logoWidth=20&logoColor=white&labelColor=000000&color=blueviolet">
-  </a>
-  <a href="https://www.youtube.com/@LibreChat"> 
-    <img
-      src="https://img.shields.io/badge/YOUTUBE-red.svg?style=for-the-badge&logo=youtube&logoColor=white&labelColor=000000&logoWidth=20">
-  </a>
-  <a href="https://docs.librechat.ai"> 
-    <img
-      src="https://img.shields.io/badge/DOCS-blue.svg?style=for-the-badge&logo=read-the-docs&logoColor=white&labelColor=000000&logoWidth=20">
-  </a>
-  <a aria-label="Sponsors" href="https://github.com/sponsors/danny-avila">
-    <img
-      src="https://img.shields.io/badge/SPONSORS-brightgreen.svg?style=for-the-badge&logo=github-sponsors&logoColor=white&labelColor=000000&logoWidth=20">
-  </a>
-</p>
-
-<p align="center">
-<a href="https://railway.com/deploy/librechat-official?referralCode=HI9hWz&utm_medium=integration&utm_source=readme&utm_campaign=librechat">
-  <img src="https://railway.com/button.svg" alt="Deploy on Railway" height="30">
-</a>
-<a href="https://template.cloud.sealos.io/deploy?templateName=librechat">
-  <img src="https://raw.githubusercontent.com/labring-actions/templates/main/Deploy-on-Sealos.svg" alt="Deploy on Sealos" height="30">
-</a>
-</p>
-
-<p align="center">
-  <a href="https://www.librechat.ai/docs/translation">
-    <img 
-      src="https://img.shields.io/badge/dynamic/json.svg?style=for-the-badge&color=2096F3&label=locize&query=%24.translatedPercentage&url=https://api.locize.app/badgedata/4cb2598b-ed4d-469c-9b04-2ed531a8cb45&suffix=%+translated" 
-      alt="Translation Progress">
-  </a>
-</p>
-
-## 🚀 What's New in v0.8.9
-
-- **Chat Projects:** Organize conversations with shared instructions and reference files.
-- **Account protection:** Register passkeys, change your email, and manage stronger account security controls.
-- **Agent Channels (beta):** Connect Agents to Slack with linked accounts, approvals, and feedback.
-- **Background Responses:** Save, review, cancel, and recover Agent API responses independently of a chat connection.
-- **SDK-backed Agents (experimental):** Register local or remote runtimes with authorized host-tool access.
-- **Tools and prompts:** Use MCP Apps, deferred Tool Search, clearer approvals, and Langfuse prompts in the catalog and Agent instructions.
-- **BYOM (highly experimental):** Enroll personal machines, select per-chat workspaces, copy attachments, and track pull requests.
-- **Agent controls:** Answer inline Ask User questions and follow resumable background Subagents with clearer task progress.
-- **Models:** Added Gemini 4 Hydrogen, GPT-6.1 Terra, Claude Fable 5.2, GPT Image 2.6 Sunburst/Flare, and restricted-access Mythos 5.2/GPT-6 Cyber.
-- **UI polish:** Deployment themes, chat controls, notifications, right-to-left layouts, restored drafts, thinking settings, and Read Aloud.
-- **Performance and security:** Faster chat loading, fewer composer re-renders, Node.js security updates, and stronger auth, file, and tool safeguards.
-
-Read the [full v0.8.9 changelog](https://www.librechat.ai/changelog/v0.8.9).
-
-# ✨ Features
-
-- 🖥️ **UI & Experience** inspired by ChatGPT with enhanced design and features
-
-- 🤖 **AI Model Selection**:  
-  - Anthropic (Claude), AWS Bedrock, OpenAI, Azure OpenAI, Google, Vertex AI, OpenAI Responses API (incl. Azure)
-  - [Custom Endpoints](https://www.librechat.ai/docs/quick_start/custom_endpoints): Use any OpenAI-compatible API with LibreChat, no proxy required
-  - Compatible with [Local & Remote AI Providers](https://www.librechat.ai/docs/configuration/librechat_yaml/ai_endpoints):
-    - Ollama, [AMD Lemonade](https://lemonade-server.ai/), groq, Cohere, Mistral AI, Apple MLX, koboldcpp, together.ai,
-    - OpenRouter, Helicone, Perplexity, ShuttleAI, Deepseek, Qwen, and more
-
-- 🔧 **[Code Interpreter API](https://www.librechat.ai/docs/features/code_interpreter)**: 
-  - Secure, Sandboxed Execution in Python, Node.js (JS/TS), Go, C/C++, Java, PHP, Rust, and Fortran
-  - Seamless File Handling: Upload, process, and download files directly
-  - No Privacy Concerns: Fully isolated and secure execution
-  - Open-Source & Self-Hostable: powered by [ClickHouse/code-interpreter](https://github.com/ClickHouse/code-interpreter)
-
-- 🔦 **Agents & Tools Integration**:  
-  - **[LibreChat Agents](https://www.librechat.ai/docs/features/agents)**:
-    - No-Code Custom Assistants: Build specialized, AI-driven helpers
-    - Agent Marketplace: Discover and deploy community-built agents
-    - Collaborative Sharing: Share agents with specific users and groups
-    - Flexible & Extensible: Use MCP Servers, tools, file search, code execution, and more
-    - [Skills](https://www.librechat.ai/docs/features/skills): Create reusable `SKILL.md` instruction bundles for manual, automatic, or always-on agent workflows
-    - [Agent Plugins](https://www.librechat.ai/docs/features/agent_plugins): Experimentally bundle deployment Skills and MCP servers into startup-loaded packages
-    - [Subagents](https://www.librechat.ai/docs/features/subagents): Delegate focused work to isolated child agent runs with their own context windows
-    - Agent Management API: Automate Agent, file, and Skill management with deployment-bound OIDC clients
-    - Attached Code Workspaces: Let Agents inspect, search, edit, and run commands in managed or personal workspaces (highly experimental)
-    - Compatible with Custom Endpoints, OpenAI, Azure, Anthropic, AWS Bedrock, Google, Vertex AI, Responses API, and more
-    - [Model Context Protocol (MCP) Support](https://modelcontextprotocol.io/clients#librechat) for Tools
-
-- 🔍 **Web Search**:  
-  - Search the internet and retrieve relevant information to enhance your AI context
-  - Combines search providers, content scrapers, and result rerankers for optimal results
-  - **Customizable Jina Reranking**: Configure custom Jina API URLs for reranking services
-  - **[Learn More →](https://www.librechat.ai/docs/features/web_search)**
-
-- 🪄 **Generative UI with Code Artifacts**:  
-  - [Code Artifacts](https://youtu.be/GfTj7O4gmd0?si=WJbdnemZpJzBrJo3) create React, HTML, and Mermaid content directly in chat
-  - Open previews fullscreen and export Mermaid diagrams as SVG or PNG
-
-- 🎨 **Image Generation & Editing**
-  - Text-to-image and image-to-image with [GPT-Image-1](https://www.librechat.ai/docs/features/image_gen#1--openai-image-tools-recommended)
-  - Text-to-image with [Stable Diffusion](https://www.librechat.ai/docs/features/image_gen#3--stable-diffusion-local), [Flux](https://www.librechat.ai/docs/features/image_gen#4--flux), or any [MCP server](https://www.librechat.ai/docs/features/image_gen#5--model-context-protocol-mcp)
-  - Produce stunning visuals from prompts or refine existing images with a single instruction
-
-- 💾 **Presets & Context Management**:  
-  - Create, Save, & Share Custom Presets  
-  - Switch between AI Endpoints and Presets mid-chat
-  - Edit, Resubmit, and Continue Messages with Conversation branching  
-  - Create and share prompts with specific users and groups
-  - [Fork Messages & Conversations](https://www.librechat.ai/docs/features/fork) for Advanced Context control
-  - Compact long conversations on demand while preserving recent context
-
-- 💬 **Multimodal & File Interactions**:  
-  - Upload and analyze images with Claude 3, GPT-4.5, GPT-4o, o1, Llama-Vision, and Gemini 📸  
-  - Chat with Files using Custom Endpoints, OpenAI, Azure, Anthropic, AWS Bedrock, & Google 🗃️
-  - Copy messages as formatted rich text for documents, email, and collaboration apps
-
-- 🌎 **Multilingual UI**:
-  - English, 中文 (简体), 中文 (繁體), العربية, Deutsch, Español, Français, Italiano
-  - Polski, Português (PT), Português (BR), Русский, 日本語, Svenska, 한국어, Tiếng Việt
-  - Türkçe, Nederlands, עברית, Català, Čeština, Dansk, Eesti, فارسی
-  - Suomi, Magyar, Հայերեն, Bahasa Indonesia, ქართული, Latviešu, ไทย, ئۇيغۇرچە
-
-- 🧠 **Reasoning UI**:  
-  - Dynamic Reasoning UI for Chain-of-Thought/Reasoning AI models like DeepSeek-R1
-
-- 🎨 **Customizable Interface**:  
-  - Customizable Dropdown & Interface that adapts to both power users and newcomers
-  - Light, dark, system, and high-contrast appearance modes
-
-- 📈 **Observability**:
-  - Export traces and logs with OpenTelemetry and connect Langfuse for Agent and model insights
-
-- 🌊 **[Resumable Streams](https://www.librechat.ai/docs/features/resumable_streams)**:  
-  - Never lose a response: AI responses automatically reconnect and resume if your connection drops
-  - Multi-Tab & Multi-Device Sync: Open the same chat in multiple tabs or pick up on another device
-  - Production-Ready: Works from single-server setups to horizontally scaled deployments with Redis
-
-- 🗣️ **Speech & Audio**:  
-  - Chat hands-free with Speech-to-Text and Text-to-Speech  
-  - Automatically send and play Audio  
-  - Supports OpenAI, Azure OpenAI, and Elevenlabs
-
-- 📥 **Import & Export Conversations**:  
-  - Import Conversations from LibreChat, ChatGPT, Chatbot UI  
-  - Export conversations as screenshots, markdown, text, json
-
-- 🔍 **Search & Discovery**:  
-  - Search all messages/conversations
-
-- 👥 **Multi-User & Secure Access**:
-  - Multi-User, Secure Authentication with OAuth2, LDAP, & Email Login Support
-  - Built-in Moderation, and Token spend tools
-
-- 🎛️ **[Admin Panel](https://www.librechat.ai/docs/features/admin_panel)**:
-  - Browser-based UI to manage users, groups, roles, and configuration overrides
-  - Edit settings and per-role/group permissions live, without redeploying
-  - Bundled with the Docker Compose stacks for one-command setup
-
-- ⚙️ **Configuration & Deployment**:  
-  - Configure Proxy, Reverse Proxy, Docker, & many Deployment options  
-  - Use [S3 with CloudFront](https://www.librechat.ai/docs/configuration/cdn/cloudfront) for stable media links, edge delivery, signed cookies, and secured downloads
-  - Use completely local or deploy on the cloud
-
-- 📖 **Open-Source & Community**:  
-  - Completely Open-Source & Built in Public  
-  - Community-driven development, support, and feedback
-
-[For a thorough review of our features, see our docs here](https://docs.librechat.ai/) 📚
-
-## 🪶 All-In-One AI Conversations with LibreChat
-
-LibreChat is a self-hosted AI chat platform that unifies all major AI providers in a single, privacy-focused interface.
-
-Beyond chat, LibreChat provides AI Agents, Model Context Protocol (MCP) support, Artifacts, Code Interpreter, custom actions, conversation search, and enterprise-ready multi-user authentication.
-
-Open source, actively developed, and built for anyone who values control over their AI infrastructure.
-
----
-
-## 🌐 Resources
-
-**GitHub Repo:**
-  - **RAG API:** [github.com/LibreChat-AI/rag-api](https://github.com/LibreChat-AI/rag-api)
-  - **Website:** [github.com/LibreChat-AI/librechat.ai](https://github.com/LibreChat-AI/librechat.ai)
-
-**Other:**
-  - **Website:** [librechat.ai](https://librechat.ai)
-  - **Documentation:** [librechat.ai/docs](https://librechat.ai/docs)
-  - **Blog:** [librechat.ai/blog](https://librechat.ai/blog)
-
----
-
-## 📝 Changelog
-
-Keep up with the latest updates by visiting the releases page and notes:
-- [Releases](https://github.com/LibreChat-AI/LibreChat/releases)
-- [Changelog](https://www.librechat.ai/changelog) 
-
-**⚠️ Please consult the [changelog](https://www.librechat.ai/changelog) for breaking changes before updating.**
-
----
-
-## ⭐ Star History
-
-<p align="center">
-  <a href="https://www.star-history.com/?type=date&repos=danny-avila%2FLibreChat">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=danny-avila/LibreChat&type=date&theme=dark&legend=top-left&sealed_token=CXsk3L39t1nlibOv3pQloYwrz8R_yXxCAe1X3DG8sEnmu3PZvzSRZGf7JvisknF83yXqMwR6IcuKLolIQBulChAOseTYP1TDglfT6clOHXzspF-DJhmmsnGasrGpLfCeOEU56Bx761CJp9xDxza5rbyXW3F1GqWNtDf9pMroBq86vS70ilRWu16VyucF" />
-      <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=danny-avila/LibreChat&type=date&legend=top-left&sealed_token=CXsk3L39t1nlibOv3pQloYwrz8R_yXxCAe1X3DG8sEnmu3PZvzSRZGf7JvisknF83yXqMwR6IcuKLolIQBulChAOseTYP1TDglfT6clOHXzspF-DJhmmsnGasrGpLfCeOEU56Bx761CJp9xDxza5rbyXW3F1GqWNtDf9pMroBq86vS70ilRWu16VyucF" />
-      <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=danny-avila/LibreChat&type=date&legend=top-left&sealed_token=CXsk3L39t1nlibOv3pQloYwrz8R_yXxCAe1X3DG8sEnmu3PZvzSRZGf7JvisknF83yXqMwR6IcuKLolIQBulChAOseTYP1TDglfT6clOHXzspF-DJhmmsnGasrGpLfCeOEU56Bx761CJp9xDxza5rbyXW3F1GqWNtDf9pMroBq86vS70ilRWu16VyucF" />
-    </picture>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://trendshift.io/repositories/4685" target="_blank" style="padding: 10px;">
-    <img src="https://trendshift.io/api/badge/repositories/4685" alt="LibreChat-AI%2FLibreChat | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/>
-  </a>
-  <a href="https://runacap.com/ross-index/q1-24/" target="_blank" rel="noopener" style="margin-left: 20px;">
-    <img style="width: 260px; height: 56px" src="https://runacap.com/wp-content/uploads/2024/04/ROSS_badge_white_Q1_2024.svg" alt="ROSS Index - Fastest Growing Open-Source Startups in Q1 2024 | Runa Capital" width="260" height="56"/>
-  </a>
+  <a href="#vision">Vision</a> •
+  <a href="#core-objectives">Core Objectives</a> •
+  <a href="#system-approach">System Approach</a> •
+  <a href="#product-experience">Product Experience</a> •
+  <a href="#roadmap">Roadmap</a> •
+  <a href="#getting-started">Getting Started</a>
 </p>
 
 ---
 
-## ✨ Contributions
+## About ALICE
 
-Contributions, suggestions, bug reports and fixes are welcome!
+ALICE is an AI platform under development by **VYRON**, with the objective of making advanced AI capabilities more accessible, practical, and cost-efficient.
 
-For new features, components, or extensions, please open an issue and discuss before sending a PR.
+Rather than relying exclusively on the capabilities of an individual AI model, ALICE is being designed as an integrated system that combines models, tools, contextual information, specialized agents, and execution workflows.
 
-If you'd like to help translate LibreChat into your language, we'd love your contribution! Improving our translations not only makes LibreChat more accessible to users around the world but also enhances the overall user experience. Please check out our [Translation Guide](https://www.librechat.ai/docs/translation).
-
----
-
-## 💖 This project exists in its current state thanks to all the people who contribute
-
-<a href="https://github.com/LibreChat-AI/LibreChat/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=LibreChat-AI/LibreChat" />
-</a>
+Its long-term objective is to enable users to accomplish complex tasks through a unified interface, regardless of the underlying model or service.
 
 ---
 
-## 🎉 Special Thanks
+<h2 id="vision">1. Vision</h2>
 
-We thank [Locize](https://locize.com) for their translation management tools that support multiple languages in LibreChat.
+The capabilities of modern AI systems are expanding rapidly. However, access to advanced capabilities often depends on expensive models, separate services, and complex workflows.
+
+ALICE aims to address this limitation through a **system-level approach to AI**.
+
+Instead of treating an AI model as the entire solution, ALICE is designed to coordinate the resources required to complete a task. These may include language models, external tools, specialized agents, retrieval systems, execution environments, and verification mechanisms.
+
+This approach aims to improve the practical capabilities of affordable models while reducing unnecessary dependence on expensive inference services.
 
 <p align="center">
-  <a href="https://locize.com" target="_blank" rel="noopener noreferrer">
-    <img src="https://github.com/user-attachments/assets/d6b70894-6064-475e-bb65-92a9e23e0077" alt="Locize Logo" height="50">
-  </a>
+  <strong>The objective is to make the complete AI system more capable, not simply to provide access to a more powerful model.</strong>
+</p>
+
+---
+
+<h2 id="core-objectives">2. Core Objectives</h2>
+
+<h3>Model-Agnostic Intelligence</h3>
+
+Provide a unified environment that can work with different AI models and providers.
+
+- Model selection based on task requirements.
+- Coordination of multiple models for complex workflows.
+- Integration with external tools and services.
+- Cost-conscious model utilization.
+- Consistent user experience across providers.
+
+<h3>AI-Assisted Development</h3>
+
+Enable users to move from ideas to functional software through coordinated AI workflows.
+
+- Application and website development.
+- Code generation, modification, and debugging.
+- Repository and project management.
+- Code execution and testing.
+- Iterative development and error correction.
+- Game development through compatible engines and development tools.
+
+<h3>Intelligent Automation</h3>
+
+Extend AI interaction beyond information generation into practical task execution.
+
+- Browser and web automation.
+- Computer and application interaction.
+- Multi-step workflow execution.
+- Repetitive task automation.
+- Tool orchestration and specialized agents.
+- Execution monitoring and result reporting.
+
+<h3>Research and Knowledge Management</h3>
+
+Provide capabilities for collecting, understanding, retrieving, and using information.
+
+- Web research and information retrieval.
+- Document and file analysis.
+- Context-aware conversations.
+- Retrieval-augmented generation.
+- Persistent knowledge and memory.
+- Information synthesis across multiple sources.
+
+<h3>Multi-Agent Coordination</h3>
+
+Coordinate specialized agents according to the requirements of a task.
+
+- Task decomposition and delegation.
+- Specialized agents for development, research, analysis, and automation.
+- Shared task context.
+- Tool access and execution workflows.
+- Result evaluation and coordination.
+
+<h3>Multimodal Interaction</h3>
+
+Develop a unified environment for different forms of AI interaction and content generation.
+
+- Text-based interaction.
+- Speech recognition and speech generation.
+- Image understanding and generation.
+- Video-related capabilities.
+- 3D content and animation.
+- Real-time voice interaction.
+
+---
+
+<h2 id="system-approach">3. System Approach</h2>
+
+ALICE is being designed around a coordinated task-execution architecture.
+
+A typical workflow is intended to follow these stages:
+
+<table>
+  <tr>
+    <th align="center">Stage</th>
+    <th>Process</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td align="center"><strong>01</strong></td>
+    <td>Intent Understanding</td>
+    <td>Interpret the user's objective and requirements.</td>
+  </tr>
+  <tr>
+    <td align="center"><strong>02</strong></td>
+    <td>Task Planning</td>
+    <td>Decompose the objective into smaller, manageable operations.</td>
+  </tr>
+  <tr>
+    <td align="center"><strong>03</strong></td>
+    <td>Resource Selection</td>
+    <td>Identify suitable models, tools, agents, and execution environments.</td>
+  </tr>
+  <tr>
+    <td align="center"><strong>04</strong></td>
+    <td>Execution</td>
+    <td>Carry out the planned operations.</td>
+  </tr>
+  <tr>
+    <td align="center"><strong>05</strong></td>
+    <td>Evaluation</td>
+    <td>Validate outputs, detect errors, and initiate corrections where necessary.</td>
+  </tr>
+  <tr>
+    <td align="center"><strong>06</strong></td>
+    <td>Result Delivery</td>
+    <td>Present the completed work and relevant outcomes to the user.</td>
+  </tr>
+</table>
+
+The underlying components may vary according to the task. The user interacts with ALICE through a unified platform.
+
+---
+
+<h2 id="product-experience">4. Product Experience</h2>
+
+ALICE is intended to provide two primary interaction experiences.
+
+<h3>Chat Mode</h3>
+
+The primary conversational interface for interacting with AI.
+
+It will serve as the central workspace for:
+
+- General AI conversations.
+- Research and information retrieval.
+- File and document interaction.
+- Development assistance.
+- Tool-assisted tasks.
+- Access to platform capabilities.
+
+<h3>Live Mode</h3>
+
+A planned real-time conversational experience designed around voice and visual interaction.
+
+Its intended capabilities include:
+
+- Real-time voice conversations.
+- Speech-to-text and text-to-speech.
+- An interactive 3D avatar.
+- Visual expressions and conversational responses.
+- A more natural one-to-one interaction experience.
+
+---
+
+<h2>5. Future Development Areas</h2>
+
+The longer-term development of ALICE includes several advanced capabilities:
+
+| Area | Intended Direction |
+|---|---|
+| Software Development | AI-assisted application and software creation |
+| Game Development | Coordinated development using game engines and tools |
+| Automation | Browser, computer, and workflow automation |
+| Research | Advanced information retrieval and analysis |
+| Multi-Agent Systems | Specialized agents and coordinated execution |
+| Content Creation | Image, video, and 3D generation |
+| Voice Interaction | Real-time speech-based conversations |
+| Visual Intelligence | Interactive avatars and multimodal experiences |
+
+<p align="center">
+  <em>These represent development objectives rather than claims of currently available functionality.</em>
+</p>
+
+---
+
+<h2 id="roadmap">6. Development Roadmap</h2>
+
+<details open>
+  <summary><strong>Phase 1 — Platform Foundation</strong></summary>
+  <br />
+
+  - Establish the ALICE application and visual identity.
+  - Customize the conversational interface.
+  - User authentication and conversation management.
+  - Administrative management interface.
+  - Establish the application architecture for future expansion.
+</details>
+
+<details>
+  <summary><strong>Phase 2 — Intelligence Infrastructure</strong></summary>
+  <br />
+
+  - Model and provider integration.
+  - Model coordination and task routing.
+  - Context retrieval and memory.
+  - Tool and agent integration.
+  - Task planning and execution workflows.
+  - Cost-efficient inference strategies.
+</details>
+
+<details>
+  <summary><strong>Phase 3 — Development and Automation</strong></summary>
+  <br />
+
+  - AI-assisted coding workflows.
+  - Repository and file operations.
+  - Code execution and testing.
+  - Browser and computer automation.
+  - Specialized agents.
+  - Game development workflows.
+</details>
+
+<details>
+  <summary><strong>Phase 4 — Multimodal Experiences</strong></summary>
+  <br />
+
+  - Speech recognition and speech generation.
+  - Real-time voice interaction.
+  - Image and video capabilities.
+  - 3D avatar integration.
+  - Visual interaction and animation.
+</details>
+
+The roadmap will evolve as the platform develops and individual capabilities are validated.
+
+---
+
+<h2>7. Technology Foundation</h2>
+
+ALICE is being developed using a modular application architecture intended to support independent components and future expansion.
+
+<h3>Current Development Environment</h3>
+
+<table>
+  <tr>
+    <th>Component</th>
+    <th>Technology</th>
+  </tr>
+  <tr>
+    <td>Frontend</td>
+    <td>React-based application</td>
+  </tr>
+  <tr>
+    <td>Backend</td>
+    <td>Node.js</td>
+  </tr>
+  <tr>
+    <td>Primary Database</td>
+    <td>MongoDB</td>
+  </tr>
+  <tr>
+    <td>Search</td>
+    <td>Meilisearch</td>
+  </tr>
+  <tr>
+    <td>Vector Database</td>
+    <td>PostgreSQL with pgvector</td>
+  </tr>
+  <tr>
+    <td>Infrastructure</td>
+    <td>Docker and Docker Compose</td>
+  </tr>
+  <tr>
+    <td>Version Control</td>
+    <td>Git and GitHub</td>
+  </tr>
+</table>
+
+Technology choices may evolve as architectural requirements change.
+
+<h3>Administrative Interface</h3>
+
+ALICE includes a separate administrative panel for platform-level management.
+
+Its administrative capabilities include:
+
+- User management.
+- Roles and permissions.
+- Groups and access controls.
+- Platform configuration.
+- Administrative settings.
+
+The administrative interface is separate from the primary user-facing application.
+
+---
+
+<h2 id="getting-started">8. Getting Started</h2>
+
+Follow these instructions to set up the project locally.
+
+<h3>Prerequisites</h3>
+
+Ensure the following tools are installed:
+
+- [Git](https://git-scm.com/)
+- [Docker Desktop](https://www.docker.com/products/docker-desktop/)
+- [Docker Compose](https://docs.docker.com/compose/)
+
+<h3>1. Clone the Repository</h3>
+
+```bash
+git clone https://github.com/brainbridge2728-gif/ALICE.git
+cd ALICE
+```
+
+<h3>2. Environment Configuration</h3>
+
+Configure the required environment variables using the provided environment template.
+
+Keep credentials, API keys, passwords, and other sensitive configuration in local environment files. Never commit private credentials to the repository.
+
+<h3>3. Start the Application</h3>
+
+```bash
+docker compose up -d
+```
+
+<h3>4. Local Access</h3>
+
+Once the services have started, access the local interfaces:
+
+| Interface | Address |
+|---|---|
+| ALICE Application | [http://localhost:3080](http://localhost:3080) |
+| Administrative Panel | [http://localhost:3000](http://localhost:3000) |
+
+---
+
+<h2>9. Project Status</h2>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Development-Active-orange?style=for-the-badge" alt="Development Status" />
+</p>
+
+ALICE is currently in its platform foundation and application customization stage.
+
+| Component | Status |
+|---|---|
+| Application foundation | Established |
+| Local development environment | Configured |
+| Source repository | Established |
+| ALICE branding and interface | In development |
+| Administrative interface | Available |
+| Intelligence infrastructure | Planned |
+| Model coordination | Planned |
+| Development workflows | Planned |
+| Automation systems | Planned |
+| Live Mode | Planned |
+| 3D Avatar | Planned |
+
+---
+
+<h2>10. Organization</h2>
+
+<p align="center">
+  <strong>VYRON</strong>
+  <br />
+  <em>Project ALICE</em>
+  <br />
+  <a href="https://github.com/brainbridge2728-gif/ALICE">GitHub Repository</a>
+</p>
+
+---
+
+<h2>License and Acknowledgements</h2>
+
+ALICE incorporates open-source software and third-party components. Their respective licenses and copyright notices must be preserved in accordance with their terms.
+
+Refer to the repository's `LICENSE` file and applicable third-party notices for licensing information.
+
+---
+
+<p align="center">
+  <strong>ALICE</strong>
+  <br />
+  <em>Artificial Labile Intelligent Cybernated Existence</em>
+  <br /><br />
+  Built under <strong>VYRON</strong>
+  <br />
+  <sub>Actively developing the next generation of intelligent systems.</sub>
+</p>
 </p>
