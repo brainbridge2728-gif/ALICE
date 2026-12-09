@@ -1,438 +1,341 @@
 <p align="center">
-  <img src="assets/alice-logo.webp.webp" alt="ALICE Logo" width="220" />
-</p>
- 
- <p align="center">
-  <img src="https://img.shields.io/badge/PROJECT-ALICE-8A2BE2?style=for-the-badge" alt="ALICE Project" />
-  <img src="https://img.shields.io/badge/STATUS-ACTIVE%20DEVELOPMENT-orange?style=for-the-badge" alt="Active Development" />
-  <img src="https://img.shields.io/badge/ORGANIZATION-VYRON-black?style=for-the-badge" alt="VYRON" />
+  <img src="assets/alice-logo.webp.webp" alt="ALICE logo" width="190" />
 </p>
 
 <h1 align="center">ALICE</h1>
 
-<h3 align="center">Artificial Labile Intelligent Cybernated Existence</h3>
-
 <p align="center">
-  <strong>A unified AI platform for intelligent interaction, development, and task execution.</strong>
+  <strong>Artificial Labile Intelligent Cybernated Existence</strong>
+  <br />
+  One place for intelligence, tools, and action.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/React-Frontend-61DAFB?style=flat&logo=react&logoColor=black" alt="React" />
-  <img src="https://img.shields.io/badge/Node.js-Backend-339933?style=flat&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/MongoDB-Database-47A248?style=flat&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Docker-Infrastructure-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Git-Version%20Control-F05032?style=flat&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Project-ALICE-8A2BE2?style=for-the-badge" alt="Project ALICE" />
+  <img src="https://img.shields.io/badge/Status-Active%20Development-orange?style=for-the-badge" alt="Active development" />
+  <img src="https://img.shields.io/badge/Organization-VYRON-black?style=for-the-badge" alt="VYRON" />
 </p>
 
 <p align="center">
-  <a href="#vision">Vision</a> •
-  <a href="#core-objectives">Core Objectives</a> •
-  <a href="#system-approach">System Approach</a> •
-  <a href="#product-experience">Product Experience</a> •
-  <a href="#roadmap">Roadmap</a> •
-  <a href="#getting-started">Getting Started</a>
-</p>
-
----
-
-## About ALICE
-
-ALICE is an AI platform under development by **VYRON**, with the objective of making advanced AI capabilities more accessible, practical, and cost-efficient.
-
-Rather than relying exclusively on the capabilities of an individual AI model, ALICE is being designed as an integrated system that combines models, tools, contextual information, specialized agents, and execution workflows.
-
-Its long-term objective is to enable users to accomplish complex tasks through a unified interface, regardless of the underlying model or service.
-
----
-
-<h2 id="vision">1. Vision</h2>
-
-The capabilities of modern AI systems are expanding rapidly. However, access to advanced capabilities often depends on expensive models, separate services, and complex workflows.
-
-ALICE aims to address this limitation through a **system-level approach to AI**.
-
-Instead of treating an AI model as the entire solution, ALICE is designed to coordinate the resources required to complete a task. These may include language models, external tools, specialized agents, retrieval systems, execution environments, and verification mechanisms.
-
-This approach aims to improve the practical capabilities of affordable models while reducing unnecessary dependence on expensive inference services.
-
-<p align="center">
-  <strong>The objective is to make the complete AI system more capable, not simply to provide access to a more powerful model.</strong>
+  <a href="#what-is-alice">What is ALICE?</a> ·
+  <a href="#our-vision">Our vision</a> ·
+  <a href="#what-were-building">What we're building</a> ·
+  <a href="#how-alice-is-designed-to-work">How it works</a> ·
+  <a href="#development">Development</a> ·
+  <a href="#project-status">Project status</a>
 </p>
 
 ---
 
-<h2 id="core-objectives">2. Core Objectives</h2>
+## What is ALICE?
 
-<h3>Model-Agnostic Intelligence</h3>
+People use different AI tools for different jobs: one for writing, another for coding, another for research, and others for voice, creativity, and productivity.
 
-Provide a unified environment that can work with different AI models and providers.
+**ALICE is being built to bring these capabilities together in one place.**
 
-- Model selection based on task requirements.
-- Coordination of multiple models for complex workflows.
-- Integration with external tools and services.
-- Cost-conscious model utilization.
-- Consistent user experience across providers.
+Instead of making people choose and switch between separate AI applications, ALICE aims to connect different AI models, tools, and services through one unified experience. You explain what you want to do, and ALICE is designed to help find the right way to do it.
 
-<h3>AI-Assisted Development</h3>
+ALICE is more than a chat interface. Its long-term goal is to understand requests, work with information, use tools, coordinate AI capabilities, and help complete useful tasks.
 
-Enable users to move from ideas to functional software through coordinated AI workflows.
+## Our vision
 
-- Application and website development.
-- Code generation, modification, and debugging.
-- Repository and project management.
-- Code execution and testing.
-- Iterative development and error correction.
-- Game development through compatible engines and development tools.
+We believe the future of AI is not about having hundreds of separate applications. It is about having one intelligent system that can bring the right capabilities together when they are needed.
 
-<h3>Intelligent Automation</h3>
+A single AI model does not have to do everything. Different models and tools have different strengths. ALICE is being designed to connect those strengths and make them work together behind one simple interface.
 
-Extend AI interaction beyond information generation into practical task execution.
+We want interacting with AI to feel natural. People should be able to type, speak, listen, create, and work alongside the system—not just send messages and receive answers.
 
-- Browser and web automation.
-- Computer and application interaction.
-- Multi-step workflow execution.
-- Repetitive task automation.
-- Tool orchestration and specialized agents.
-- Execution monitoring and result reporting.
+Our goal is to make advanced AI more accessible, adaptable, and useful in everyday life.
 
-<h3>Research and Knowledge Management</h3>
+<p align="center">
+  <strong>We are not building another chatbot. We are building a place where you don't have to find a different AI for every task. You simply have ALICE.</strong>
+</p>
 
-Provide capabilities for collecting, understanding, retrieving, and using information.
+## What we're building
 
-- Web research and information retrieval.
-- Document and file analysis.
-- Context-aware conversations.
-- Retrieval-augmented generation.
-- Persistent knowledge and memory.
-- Information synthesis across multiple sources.
+ALICE is planned as a growing AI ecosystem. These are the main areas we want to bring together.
 
-<h3>Multi-Agent Coordination</h3>
+### One place for different AI models
 
-Coordinate specialized agents according to the requirements of a task.
+Connect multiple models and providers through a common experience.
 
-- Task decomposition and delegation.
-- Specialized agents for development, research, analysis, and automation.
-- Shared task context.
-- Tool access and execution workflows.
-- Result evaluation and coordination.
+- Choose models based on the task.
+- Connect different AI providers.
+- Route work to suitable models and services.
+- Use resources with cost and capability in mind.
+- Keep the experience consistent as providers change.
 
-<h3>Multimodal Interaction</h3>
+### Help with real work
 
-Develop a unified environment for different forms of AI interaction and content generation.
+Move beyond answers and support users as they work toward a result.
 
-- Text-based interaction.
-- Speech recognition and speech generation.
+- Research topics and organize information.
+- Read and work with documents and files.
+- Help write, understand, and improve code.
+- Support software and website development.
+- Connect tools that can carry out tasks.
+
+### Tools, agents, and automation
+
+Give ALICE ways to work with external tools instead of relying only on text generation.
+
+- Use tools and connected services.
+- Break larger requests into smaller steps.
+- Coordinate specialized AI agents.
+- Support browser and computer workflows.
+- Track work and report the results.
+
+### Memory and knowledge
+
+Help conversations make use of relevant information and context.
+
+- Retrieve information from documents and knowledge sources.
+- Use context across a task.
+- Support retrieval-augmented generation (RAG).
+- Build useful memory and knowledge features over time.
+
+### Voice and visual interaction
+
+Make AI interaction feel more natural than typing alone.
+
+- Speech recognition and spoken responses.
+- Real-time voice conversations.
 - Image understanding and generation.
 - Video-related capabilities.
-- 3D content and animation.
-- Real-time voice interaction.
+- An interactive 3D avatar and visual expressions.
 
----
+*These are development goals. Not every capability listed here is available today.*
 
-<h2 id="system-approach">3. System Approach</h2>
+## How ALICE is designed to work
 
-ALICE is being designed around a coordinated task-execution architecture.
+The idea is simple: users describe the outcome they want, while ALICE coordinates the capabilities needed to help achieve it.
 
-A typical workflow is intended to follow these stages:
+A planned task flow looks like this:
 
-<table>
-  <tr>
-    <th align="center">Stage</th>
-    <th>Process</th>
-    <th>Description</th>
-  </tr>
-  <tr>
-    <td align="center"><strong>01</strong></td>
-    <td>Intent Understanding</td>
-    <td>Interpret the user's objective and requirements.</td>
-  </tr>
-  <tr>
-    <td align="center"><strong>02</strong></td>
-    <td>Task Planning</td>
-    <td>Decompose the objective into smaller, manageable operations.</td>
-  </tr>
-  <tr>
-    <td align="center"><strong>03</strong></td>
-    <td>Resource Selection</td>
-    <td>Identify suitable models, tools, agents, and execution environments.</td>
-  </tr>
-  <tr>
-    <td align="center"><strong>04</strong></td>
-    <td>Execution</td>
-    <td>Carry out the planned operations.</td>
-  </tr>
-  <tr>
-    <td align="center"><strong>05</strong></td>
-    <td>Evaluation</td>
-    <td>Validate outputs, detect errors, and initiate corrections where necessary.</td>
-  </tr>
-  <tr>
-    <td align="center"><strong>06</strong></td>
-    <td>Result Delivery</td>
-    <td>Present the completed work and relevant outcomes to the user.</td>
-  </tr>
-</table>
+1. **Understand** — identify what the user wants and any important requirements.
+2. **Plan** — split a larger request into clear steps.
+3. **Choose** — select suitable models, tools, agents, or services.
+4. **Work** — carry out the steps using the available capabilities.
+5. **Check** — review the result and identify problems where possible.
+6. **Deliver** — show the user the result and explain what was completed.
 
-The underlying components may vary according to the task. The user interacts with ALICE through a unified platform.
+The exact process will depend on the task. The aim is to keep the experience simple even when the work behind it is complex.
 
----
+## The ALICE experience
 
-<h2 id="product-experience">4. Product Experience</h2>
+We are developing two main ways to interact with ALICE.
 
-ALICE is intended to provide two primary interaction experiences.
+### Chat
 
-<h3>Chat Mode</h3>
+The central workspace for everyday interaction.
 
-The primary conversational interface for interacting with AI.
+It is intended to bring together conversations, research, files, development help, and tool-assisted work in one interface.
 
-It will serve as the central workspace for:
+### Live
 
-- General AI conversations.
-- Research and information retrieval.
-- File and document interaction.
-- Development assistance.
-- Tool-assisted tasks.
-- Access to platform capabilities.
+A planned real-time experience focused on voice and visual interaction.
 
-<h3>Live Mode</h3>
+The longer-term direction includes natural voice conversations, speech recognition and generation, and an interactive 3D avatar.
 
-A planned real-time conversational experience designed around voice and visual interaction.
+## Development roadmap
 
-Its intended capabilities include:
+The roadmap describes the direction of the project. Features will be added and marked as they are implemented and tested.
 
-- Real-time voice conversations.
-- Speech-to-text and text-to-speech.
-- An interactive 3D avatar.
-- Visual expressions and conversational responses.
-- A more natural one-to-one interaction experience.
+| Stage | Focus | Direction |
+|---|---|---|
+| 1 | Platform foundation | Application, interface, identity, and core user experience |
+| 2 | AI connections | Models, providers, routing, and context |
+| 3 | Tools and agents | Tool use, task planning, and coordinated workflows |
+| 4 | Development and automation | Coding support, project workflows, and computer interaction |
+| 5 | Voice and visual experience | Speech, real-time interaction, and 3D avatar |
+| 6 | Expanded capabilities | More multimodal tools and creative workflows |
 
----
+## Technology
 
-<h2>5. Future Development Areas</h2>
+ALICE is being developed as a modular application. The current repository includes a React-based frontend and a Node.js backend, with supporting services for data, search, and retrieval.
 
-The longer-term development of ALICE includes several advanced capabilities:
-
-| Area | Intended Direction |
+| Area | Technology |
 |---|---|
-| Software Development | AI-assisted application and software creation |
-| Game Development | Coordinated development using game engines and tools |
-| Automation | Browser, computer, and workflow automation |
-| Research | Advanced information retrieval and analysis |
-| Multi-Agent Systems | Specialized agents and coordinated execution |
-| Content Creation | Image, video, and 3D generation |
-| Voice Interaction | Real-time speech-based conversations |
-| Visual Intelligence | Interactive avatars and multimodal experiences |
+| Frontend | React |
+| Backend | Node.js |
+| Main database | MongoDB |
+| Search | Meilisearch |
+| Vector storage | PostgreSQL with pgvector |
+| Local infrastructure | Docker Compose |
+| Version control | Git and GitHub |
 
-<p align="center">
-  <em>These represent development objectives rather than claims of currently available functionality.</em>
-</p>
+The architecture and technology choices may change as the project grows.
 
----
+## Running ALICE
 
-<h2 id="roadmap">6. Development Roadmap</h2>
+You can run ALICE in either of two ways. Choose the setup that matches how you want to work.
 
-<details open>
-  <summary><strong>Phase 1 — Platform Foundation</strong></summary>
-  <br />
+- **Docker setup:** Run the application and its supporting services in containers. This is the simpler option if you want to start the stack without running the Node.js services directly on your machine.
+- **Local development setup:** Run the frontend and backend from the source code on your machine. You can still use Docker for databases and other supporting services.
 
-  - Establish the ALICE application and visual identity.
-  - Customize the conversational interface.
-  - User authentication and conversation management.
-  - Administrative management interface.
-  - Establish the application architecture for future expansion.
-</details>
+### Option 1: Run with Docker
 
-<details>
-  <summary><strong>Phase 2 — Intelligence Infrastructure</strong></summary>
-  <br />
-
-  - Model and provider integration.
-  - Model coordination and task routing.
-  - Context retrieval and memory.
-  - Tool and agent integration.
-  - Task planning and execution workflows.
-  - Cost-efficient inference strategies.
-</details>
-
-<details>
-  <summary><strong>Phase 3 — Development and Automation</strong></summary>
-  <br />
-
-  - AI-assisted coding workflows.
-  - Repository and file operations.
-  - Code execution and testing.
-  - Browser and computer automation.
-  - Specialized agents.
-  - Game development workflows.
-</details>
-
-<details>
-  <summary><strong>Phase 4 — Multimodal Experiences</strong></summary>
-  <br />
-
-  - Speech recognition and speech generation.
-  - Real-time voice interaction.
-  - Image and video capabilities.
-  - 3D avatar integration.
-  - Visual interaction and animation.
-</details>
-
-The roadmap will evolve as the platform develops and individual capabilities are validated.
-
----
-
-<h2>7. Technology Foundation</h2>
-
-ALICE is being developed using a modular application architecture intended to support independent components and future expansion.
-
-<h3>Current Development Environment</h3>
-
-<table>
-  <tr>
-    <th>Component</th>
-    <th>Technology</th>
-  </tr>
-  <tr>
-    <td>Frontend</td>
-    <td>React-based application</td>
-  </tr>
-  <tr>
-    <td>Backend</td>
-    <td>Node.js</td>
-  </tr>
-  <tr>
-    <td>Primary Database</td>
-    <td>MongoDB</td>
-  </tr>
-  <tr>
-    <td>Search</td>
-    <td>Meilisearch</td>
-  </tr>
-  <tr>
-    <td>Vector Database</td>
-    <td>PostgreSQL with pgvector</td>
-  </tr>
-  <tr>
-    <td>Infrastructure</td>
-    <td>Docker and Docker Compose</td>
-  </tr>
-  <tr>
-    <td>Version Control</td>
-    <td>Git and GitHub</td>
-  </tr>
-</table>
-
-Technology choices may evolve as architectural requirements change.
-
-<h3>Administrative Interface</h3>
-
-ALICE includes a separate administrative panel for platform-level management.
-
-Its administrative capabilities include:
-
-- User management.
-- Roles and permissions.
-- Groups and access controls.
-- Platform configuration.
-- Administrative settings.
-
-The administrative interface is separate from the primary user-facing application.
-
----
-
-<h2 id="getting-started">8. Getting Started</h2>
-
-Follow these instructions to set up the project locally.
-
-<h3>Prerequisites</h3>
-
-Ensure the following tools are installed:
+#### Requirements
 
 - [Git](https://git-scm.com/)
-- [Docker Desktop](https://www.docker.com/products/docker-desktop/)
-- [Docker Compose](https://docs.docker.com/compose/)
+- [Docker Desktop](https://www.docker.com/products/docker-desktop/) with the Docker Compose plugin
 
-<h3>1. Clone the Repository</h3>
+#### Get the source
 
 ```bash
 git clone https://github.com/brainbridge2728-gif/ALICE.git
 cd ALICE
 ```
 
-<h3>2. Environment Configuration</h3>
+#### Configure the environment
 
-Configure the required environment variables using the provided environment template.
+Create your local environment file from the example:
 
-Keep credentials, API keys, passwords, and other sensitive configuration in local environment files. Never commit private credentials to the repository.
+```bash
+cp .env.example .env
+```
 
-<h3>3. Start the Application</h3>
+On Windows PowerShell, use:
+
+```powershell
+Copy-Item .env.example .env
+```
+
+Open `.env` and review the settings required by your setup. Add your own provider API keys and secrets where needed. Do not share the file or commit it to Git.
+
+#### Start the application
 
 ```bash
 docker compose up -d
 ```
 
-<h3>4. Local Access</h3>
+Check the services:
 
-Once the services have started, access the local interfaces:
+```bash
+docker compose ps
+```
 
-| Interface | Address |
+Open the application at the address and port configured by the repository's environment and Docker Compose files. In the standard development configuration, the main application is commonly available at:
+
+```text
+http://localhost:3080
+```
+
+To view container logs:
+
+```bash
+docker compose logs -f
+```
+
+To stop the containers without deleting stored database data:
+
+```bash
+docker compose down
+```
+
+**Important:** Do not add `-v` to the `docker compose down` command unless you intentionally want to remove Docker volumes and the data stored in them.
+
+### Option 2: Run from source (local development)
+
+Use this option if you want to work directly on the frontend or backend code.
+
+#### Requirements
+
+- [Git](https://git-scm.com/)
+- [Node.js](https://nodejs.org/) and npm (use the version specified in `.nvmrc` when possible)
+- [Docker Desktop](https://www.docker.com/products/docker-desktop/) for the supporting services if you are not using remote services
+
+#### Get the source and install dependencies
+
+```bash
+git clone https://github.com/brainbridge2728-gif/ALICE.git
+cd ALICE
+npm ci
+```
+
+Build the frontend and its shared packages:
+
+```bash
+npm run frontend
+```
+
+#### Start supporting services
+
+If your backend uses the repository's local MongoDB, Meilisearch, vector database, and RAG services, start those services with Docker Compose:
+
+```bash
+docker compose up -d mongodb meilisearch vectordb rag_api
+```
+
+If you already have compatible services running elsewhere, you can use those instead by configuring the relevant values in your local environment file.
+
+#### Run the backend locally
+
+In one terminal, from the repository root:
+
+```bash
+npm run backend:dev
+```
+
+Keep this terminal open while you use the application. The backend uses the settings in your local environment file.
+
+#### Run the frontend locally
+
+Open a second terminal, go to the repository root, and run:
+
+```bash
+npm run frontend:dev
+```
+
+Open the URL printed by Vite. With the current development configuration, it is usually:
+
+```text
+http://localhost:3090
+```
+
+The frontend development server proxies API requests to the backend configured in the environment. If you are only changing the UI, you can run the frontend by itself, but API-dependent features such as login and chat need a reachable, compatible backend.
+
+### Which setup should you choose?
+
+| Your goal | Recommended setup |
 |---|---|
-| ALICE Application | [http://localhost:3080](http://localhost:3080) |
-| Administrative Panel | [http://localhost:3000](http://localhost:3000) |
+| Start the application without running Node.js services directly | Docker |
+| Develop or modify the frontend | Local frontend; connect it to a reachable backend |
+| Develop or modify the backend | Local backend with supporting services |
+| Work on both frontend and backend | Local frontend + local backend; Docker for supporting services |
 
----
+### Development notes
 
-<h2>9. Project Status</h2>
+- Commands should be run from the repository root unless stated otherwise.
+- Keep API keys, passwords, tokens, and other private values in your local environment file. Never commit secrets to Git.
+- Do not delete Docker volumes when stopping the application unless you intend to erase the data stored in them.
+- The exact services and ports depend on the repository's current Compose and environment configuration.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Development-Active-orange?style=for-the-badge" alt="Development Status" />
-</p>
+## Project status
 
-ALICE is currently in its platform foundation and application customization stage.
+ALICE is in active development. The current work focuses on the application foundation and the ALICE user experience. The broader intelligence, automation, voice, and avatar capabilities are being developed as longer-term goals.
 
-| Component | Status |
-|---|---|
-| Application foundation | Established |
-| Local development environment | Configured |
-| Source repository | Established |
-| ALICE branding and interface | In development |
-| Administrative interface | Available |
-| Intelligence infrastructure | Planned |
-| Model coordination | Planned |
-| Development workflows | Planned |
-| Automation systems | Planned |
-| Live Mode | Planned |
-| 3D Avatar | Planned |
+We will update this README as features become available and have been tested. Planned features should not be treated as released functionality.
 
----
+## Organization
 
-<h2>10. Organization</h2>
+**VYRON**  
+Project ALICE
 
-<p align="center">
-  <strong>VYRON</strong>
-  <br />
-  <em>Project ALICE</em>
-  <br />
-  <a href="https://github.com/brainbridge2728-gif/ALICE">GitHub Repository</a>
-</p>
+[View the ALICE repository](https://github.com/brainbridge2728-gif/ALICE)
 
----
+## License and acknowledgements
 
-<h2>License and Acknowledgements</h2>
+ALICE uses open-source software and third-party components. Their original licenses, copyright notices, and required acknowledgements must be respected.
 
-ALICE incorporates open-source software and third-party components. Their respective licenses and copyright notices must be preserved in accordance with their terms.
-
-Refer to the repository's `LICENSE` file and applicable third-party notices for licensing information.
+See the repository's `LICENSE` file and the relevant third-party notices for details.
 
 ---
 
 <p align="center">
   <strong>ALICE</strong>
   <br />
-  <em>Artificial Labile Intelligent Cybernated Existence</em>
+  Artificial Labile Intelligent Cybernated Existence
   <br /><br />
   Built under <strong>VYRON</strong>
-  <br />
-  <sub>Actively developing the next generation of intelligent systems.</sub>
-</p>
 </p>
