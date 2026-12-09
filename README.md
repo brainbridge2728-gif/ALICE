@@ -43,6 +43,10 @@ We believe the future of AI is not about having hundreds of separate application
 
 A single AI model does not have to do everything. Different models and tools have different strengths. ALICE is being designed to connect those strengths and make them work together behind one simple interface.
 
+Another central part of this vision is to reduce how much raw model capability a task requires. We want ALICE's architecture to help smaller, more affordable models handle work that would otherwise demand a much larger model. Through planning, orchestration, tools, specialist agents, shared context, and result verification, ALICE aims to close the quality gap while reducing the cost and time needed to complete tasks.
+
+This does not mean a small model will always match a frontier model on every task. The goal is to make the overall system more capable than the model working alone, and to use stronger models selectively when a task genuinely needs them.
+
 We want interacting with AI to feel natural. People should be able to type, speak, listen, create, and work alongside the system—not just send messages and receive answers.
 
 Our goal is to make advanced AI more accessible, adaptable, and useful in everyday life.
@@ -64,6 +68,24 @@ Connect multiple models and providers through a common experience.
 - Route work to suitable models and services.
 - Use resources with cost and capability in mind.
 - Keep the experience consistent as providers change.
+
+### Capability amplification: more from smaller models
+
+A major ALICE objective is to make the complete AI system—not just the underlying model—responsible for the quality of the result.
+
+A smaller model may struggle when asked to solve a complex task in one step. ALICE is being designed to support it with a structured environment around the model:
+
+- **Task decomposition:** break complex requests into smaller, manageable steps.
+- **Intelligent routing:** send each step to a model suited to its difficulty, capability, and cost.
+- **Tool use:** let models retrieve information, run operations, inspect files, and use external capabilities instead of relying only on what they remember.
+- **Specialist agents:** delegate focused parts of a task to agents with the right instructions and tools.
+- **Shared context and memory:** provide the information each step needs without repeatedly sending irrelevant context.
+- **Verification and correction:** inspect outputs, detect errors where possible, and retry or revise weak results.
+- **Model collaboration:** combine the work of multiple models when that is more effective than relying on one model.
+
+The objective is to achieve output quality approaching that of much larger models on suitable tasks, while using less expensive resources and reducing unnecessary processing time. Stronger models can still be used for difficult steps when needed.
+
+This is a core research and engineering direction for ALICE. Comparable quality, lower cost, and faster completion are goals to measure and improve—not guaranteed results for every model or task.
 
 ### Help with real work
 
@@ -108,18 +130,18 @@ Make AI interaction feel more natural than typing alone.
 
 ## How ALICE is designed to work
 
-The idea is simple: users describe the outcome they want, while ALICE coordinates the capabilities needed to help achieve it.
+The idea is simple: users describe the outcome they want, while ALICE coordinates the capabilities needed to help achieve it. The model is one part of the system; the surrounding orchestration and execution layer helps turn its capabilities into useful work.
 
 A planned task flow looks like this:
 
 1. **Understand** — identify what the user wants and any important requirements.
 2. **Plan** — split a larger request into clear steps.
-3. **Choose** — select suitable models, tools, agents, or services.
-4. **Work** — carry out the steps using the available capabilities.
-5. **Check** — review the result and identify problems where possible.
+3. **Choose** — select suitable models, tools, agents, or services for each step, considering capability and cost.
+4. **Work** — carry out the steps, using tools and specialist capabilities where useful.
+5. **Check** — review outputs, detect problems where possible, and correct or delegate weak steps.
 6. **Deliver** — show the user the result and explain what was completed.
 
-The exact process will depend on the task. The aim is to keep the experience simple even when the work behind it is complex.
+This approach is intended to make smaller models more useful on complex tasks by giving them structure, context, tools, and support. The exact process will depend on the task. The aim is to keep the experience simple even when the work behind it is complex.
 
 ## The ALICE experience
 
@@ -145,10 +167,11 @@ The roadmap describes the direction of the project. Features will be added and m
 |---|---|---|
 | 1 | Platform foundation | Application, interface, identity, and core user experience |
 | 2 | AI connections | Models, providers, routing, and context |
-| 3 | Tools and agents | Tool use, task planning, and coordinated workflows |
-| 4 | Development and automation | Coding support, project workflows, and computer interaction |
-| 5 | Voice and visual experience | Speech, real-time interaction, and 3D avatar |
-| 6 | Expanded capabilities | More multimodal tools and creative workflows |
+| 3 | Capability amplification | Task decomposition, cost-aware routing, model collaboration, and output verification |
+| 4 | Tools and agents | Tool use, specialist agents, and coordinated workflows |
+| 5 | Development and automation | Coding support, project workflows, and computer interaction |
+| 6 | Voice and visual experience | Speech, real-time interaction, and 3D avatar |
+| 7 | Expanded capabilities | More multimodal tools and creative workflows |
 
 ## Technology
 
